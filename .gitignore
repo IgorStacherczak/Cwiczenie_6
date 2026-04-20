@@ -1,0 +1,15 @@
+bin/
+obj/
+.idea/
+*.sln.iml
+*.user
+*.rsuser
+*.suo
+*.log
+.DS_Store
+Thumbs.db
+publish/
+out/
+packages/
+*.nupkg
+TestResults/
